@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Bauhaus · Historia</title>
+<!-- HEAD COMÚN -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+  // paleta bauhaus para estilos inline si quisieras
+  window.bauhaus = { rojo:'#e31b23', azul:'#1b48e3', amarillo:'#f2c100', negro:'#111111', blanco:'#ffffff' };
+</script>
+</head>
+<body id="top" class="min-h-screen bg-white text-neutral-900 flex flex-col">
+<!-- TOPBAR + NAVBAR (igual que Home) -->
+
+
+<div id="navbar"></div>
+
+<main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+<header>
+<h1 class="text-3xl font-extrabold tracking-tight">Historia de la Bauhaus</h1>
+<p class="mt-2 max-w-3xl text-lg">Fundada en 1919 en Weimar, la escuela se trasladó a Dessau en 1925, donde alcanzó su auge, y finalmente a Berlín en 1932. Fue cerrada en 1933 por el régimen nazi, pero su influencia global perdura hasta hoy.</p>
+</header>
+<ol class="relative border-s-2 border-neutral-200 pl-6 grid gap-8">
+<li class="relative ps-6">
+<span class="absolute -start-2 top-1.5 w-3 h-3 rounded-full" style="background:#e31b23"></span>
+<div class="flex items-baseline gap-3 flex-wrap">
+<span class="text-sm font-bold tracking-wide" style="color:#e31b23">1919</span>
+<h3 class="text-lg font-semibold">Weimar</h3>
+</div>
+<p class="mt-1 text-neutral-700">Fundación por Walter Gropius. Integración de talleres de artesanía y artes aplicadas con la formación artística.</p>
+</li>
+<li class="relative ps-6">
+<span class="absolute -start-2 top-1.5 w-3 h-3" style="background:#f2c100"></span>
+<div class="flex items-baseline gap-3 flex-wrap">
+<span class="text-sm font-bold tracking-wide" style="color:#f2c100">1925</span>
+<h3 class="text-lg font-semibold">Dessau</h3>
+</div>
+<p class="mt-1 text-neutral-700">Nuevo edificio diseñado por Gropius. Consolidación de talleres y avance en arquitectura, mobiliario y tipografía.</p>
+</li>
+<li class="relative ps-6">
+<span class="absolute -start-2 top-1.5 w-3 h-3" style="background:#1b48e3"></span>
+<div class="flex items-baseline gap-3 flex-wrap">
+<span class="text-sm font-bold tracking-wide" style="color:#1b48e3">1932</span>
+<h3 class="text-lg font-semibold">Berlín</h3>
+</div>
+<p class="mt-1 text-neutral-700">Traslado bajo la dirección de Mies van der Rohe. Cierre definitivo en 1933 por presión política.</p>
+</li>
+</ol>
+<div class="grid md:grid-cols-3 gap-4">
+<figure class="rounded-2xl border overflow-hidden">
+  <div class="aspect-[4/3] bg-neutral-100 overflow-hidden">
+    <img src="../img/arquitectura/weimar-bauhaus5jpg.webp" alt="Weimar Bauhaus 1919" class="w-full h-full object-cover">
+  </div>
+  <figcaption class="p-3 text-sm text-neutral-700">Weimar (1919)</figcaption>
+</figure>
+<figure class="rounded-2xl border overflow-hidden">
+  <div class="aspect-[4/3] bg-neutral-100 overflow-hidden">
+    <img src="../img/arquitectura/Bauhaus-Dessau_main_building.jpg" alt="Dessau Bauhaus 1925" class="w-full h-full object-cover">
+  </div>
+  <figcaption class="p-3 text-sm text-neutral-700">Dessau (1925)</figcaption>
+</figure>
+<figure class="rounded-2xl border overflow-hidden">
+  <div class="aspect-[4/3] bg-neutral-100 overflow-hidden">
+    <img src="../img/arquitectura/berlin bauhaus.jpg" alt="Berlín Bauhaus 1932" class="w-full h-full object-cover">
+  </div>
+  <figcaption class="p-3 text-sm text-neutral-700">Berlín (1932)</figcaption>
+</figure>
+</div>
+</main>
+
+
+<div id="footer"></div>
+<script src="../js/app.js" defer></script>
+</body>
+</html>

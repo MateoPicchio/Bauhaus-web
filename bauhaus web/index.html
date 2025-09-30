@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Bauhaus · Home</title>
+<!-- HEAD COMÚN -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body id="top" class="min-h-screen bg-white text-neutral-900 flex flex-col">
+<!-- TOPBAR + NAVBAR -->
+
+
+<div id="navbar"></div>
+
+<main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+<section aria-labelledby="home-title" class="grid gap-8">
+<div class="grid md:grid-cols-2 gap-6 items-center">
+<div>
+<h1 id="home-title" class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">Bauhaus</h1>
+<p class="mt-4 text-lg leading-relaxed">La Bauhaus, fundada en 1919 en Weimar por Walter Gropius, unificó arte, artesanía e industria para diseñar objetos y espacios funcionales, simples y accesibles. Su legado continúa influyendo el diseño moderno en todo el mundo.</p>
+<blockquote class="mt-6 border-l-4 pl-4 italic text-neutral-700">“Nuestro principio rector era que el diseño no es un asunto intelectual ni material, sino simplemente una parte integral de la vida cotidiana, necesaria para todos en una sociedad civilizada.” — Walter Gropius</blockquote>
+<div class="mt-6 flex gap-3">
+<a href="sitio/historia.html" class="px-4 py-2 rounded-2xl font-semibold text-white" style="background:#e31b23">Explorar</a>
+<a href="sitio/obras.html" class="px-4 py-2 rounded-2xl font-semibold border border-neutral-900">Ver obras</a>
+</div>
+</div>
+<div class="aspect-[4/3] w-full bg-neutral-100 rounded-2xl overflow-hidden">
+  <img src="img/arquitectura/Bauhaus-Dessau_main_building.jpg" alt="Edificio principal de la Bauhaus en Dessau" class="w-full h-full object-cover">
+</div>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<a href="sitio/historia.html" class="rounded-2xl border p-5 flex flex-col gap-2 transition hover:-translate-y-0.5 hover:shadow"><span class="text-xl font-bold">Historia</span><span class="text-sm text-neutral-700">Weimar · Dessau · Berlín</span><span class="mt-2 h-1.5 w-16 rounded-full" style="background:#f2c100"></span></a>
+<a href="sitio/figuras.html" class="rounded-2xl border p-5 flex flex-col gap-2 transition hover:-translate-y-0.5 hover:shadow"><span class="text-xl font-bold">Figuras</span><span class="text-sm text-neutral-700">Gropius, Meyer, Mies, Klee, Kandinsky…</span><span class="mt-2 h-1.5 w-16 rounded-full" style="background:#1b48e3"></span></a>
+<a href="sitio/obras.html" class="rounded-2xl border p-5 flex flex-col gap-2 transition hover:-translate-y-0.5 hover:shadow"><span class="text-xl font-bold">Obras</span><span class="text-sm text-neutral-700">Arquitectura, mobiliario, tipografía</span><span class="mt-2 h-1.5 w-16 rounded-full" style="background:#e31b23"></span></a>
+<a href="sitio/filosofia.html" class="rounded-2xl border p-5 flex flex-col gap-2 transition hover:-translate-y-0.5 hover:shadow text-white" style="background:#111111"><span class="text-xl font-bold">Filosofía</span><span class="text-sm text-white/80">Función, forma, producción</span></a>
+</div>
+</section>
+</main>
+
+<div id="footer"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>

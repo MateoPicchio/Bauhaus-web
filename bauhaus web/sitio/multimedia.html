@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Bauhaus · Multimedia</title>
+<!-- HEAD COMÚN -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+  // paleta bauhaus para estilos inline si quisieras
+  window.bauhaus = { rojo:'#e31b23', azul:'#1b48e3', amarillo:'#f2c100', negro:'#111111', blanco:'#ffffff' };
+</script>
+</head>
+<body id="top" class="min-h-screen bg-white text-neutral-900 flex flex-col">
+<!-- TOPBAR + NAVBAR -->
+<div id="navbar"></div>
+
+<main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+  <h1 class="text-3xl font-extrabold tracking-tight">Galería Multimedia</h1>
+  <p class="mt-2 max-w-3xl text-lg text-neutral-700">Un recorrido visual y audiovisual por las creaciones y conceptos más emblemáticos de la Bauhaus.</p>
+
+  <!-- Sección Videos -->
+  <section class="mt-12">
+    <h2 class="text-2xl font-bold border-b-2 border-neutral-200 pb-2 mb-6">Videos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <figure>
+        <div class="aspect-video rounded-lg overflow-hidden border">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/Y69wOKg6yp4" title="Recorrido por Dessau" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <figcaption class="text-sm text-neutral-700 mt-2">Recorrido virtual por el edificio de la Bauhaus en Dessau.</figcaption>
+      </figure>
+      <figure>
+        <div class="aspect-video rounded-lg overflow-hidden border">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/3TFmr6y8lcM" title="Documental sobre la influencia de la Bauhaus" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <figcaption class="text-sm text-neutral-700 mt-2">Documental sobre la influencia de la Bauhaus en el diseño moderno.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Sección Arquitectura -->
+  <section class="mt-12">
+    <h2 id="arquitectura" class="text-2xl font-bold border-b-2 border-neutral-200 pb-2 mb-6">Arquitectura</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <figure class="rounded-lg overflow-hidden"><img src="../img/arquitectura/Bauhaus-Dessau_main_building.jpg" alt="Edificio de la Bauhaus en Dessau" class="aspect-video w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/arquitectura/weimar-bauhaus5jpg.webp" alt="Edificio de la Bauhaus en Weimar" class="aspect-video w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/arquitectura/berlin bauhaus.jpg" alt="Edificio de la Bauhaus en Berlín" class="aspect-video w-full object-cover"></figure>
+    </div>
+  </section>
+
+  <!-- Sección Mobiliario -->
+  <section class="mt-12">
+    <h2 id="mobiliario" class="text-2xl font-bold border-b-2 border-neutral-200 pb-2 mb-6">Mobiliario</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/wassily silla.jpg" alt="Silla Wassily de Marcel Breuer" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/Cesca Chair.jpg" alt="Silla Cesca de Marcel Breuer" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/MR 10. 1927..jpg" alt="Silla MR 10 de Mies van der Rohe" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/Silla Basculante.jpg" alt="Silla Basculante LC1" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/Silla Bibendum.jpg" alt="Silla Bibendum de Eileen Gray" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/mobiliario/Silla Barcelona.jpg" alt="Silla Barcelona de Mies van der Rohe" class="aspect-square w-full object-cover"></figure>
+    </div>
+  </section>
+
+  <!-- Sección Objetos -->
+  <section class="mt-12">
+    <h2 id="objetos" class="text-2xl font-bold border-b-2 border-neutral-200 pb-2 mb-6">Objetos</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/Ajedrez Bauhaus.jpg" alt="Ajedrez Bauhaus de Josef Hartwig" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/bauhaus cuna.jpg" alt="Cuna Bauhaus de Peter Keler" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/tetera tac.jpg" alt="Tetera TAC de Walter Gropius" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/Wagenfeld sobremesa .png" alt="Lámpara de sobremesa Wagenfeld WG24" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/cenicero Marianne Brand.jpg" alt="Cenicero de Marianne Brandt" class="aspect-square w-full object-cover"></figure>
+      <figure class="rounded-lg overflow-hidden"><img src="../img/objetos/Alma Siedhoff-Buscher barcos.jpg" alt="Juguete de barcos de Alma Siedhoff-Buscher" class="aspect-square w-full object-cover"></figure>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer"></div>
+<script src="../js/app.js" defer></script>
+</body>
+</html>
+
+  </div>
+  

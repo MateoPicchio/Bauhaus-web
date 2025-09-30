@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Bauhaus · Obras y Creaciones</title>
+<!-- HEAD COMÚN -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+  // paleta bauhaus para estilos inline si quisieras
+  window.bauhaus = { rojo:'#e31b23', azul:'#1b48e3', amarillo:'#f2c100', negro:'#111111', blanco:'#ffffff' };
+</script>
+
+</head>
+<body id="top" class="min-h-screen bg-white text-neutral-900 flex flex-col">
+<!-- TOPBAR + NAVBAR -->
+
+<div id="navbar"></div>
+
+<main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+<h1 class="text-3xl font-extrabold tracking-tight">Obras y Creaciones</h1>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
+<a href="multimedia.html#arquitectura" class="block rounded-2xl border overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg">
+  <div class="aspect-[4/3] bg-neutral-100">
+    <img src="../img/arquitectura/Bauhaus-Dessau_main_building.jpg" alt="Edificio Bauhaus en Dessau" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4">
+    <h3 class="font-bold text-lg">Arquitectura</h3>
+    <p class="text-sm text-neutral-700">Edificio Dessau, volúmenes puros y funcionales</p>
+    <div class="mt-3 h-1.5 w-16 rounded-full" style="background:#1b48e3"></div>
+  </div>
+</a>
+<a href="multimedia.html#mobiliario" class="block rounded-2xl border overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg">
+  <div class="aspect-[4/3] bg-neutral-100">
+    <img src="../img/mobiliario/wassily silla.jpg" alt="Silla Wassily" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4">
+    <h3 class="font-bold text-lg">Mobiliario</h3>
+    <p class="text-sm text-neutral-700">Silla Wassily, estructuras tubulares de acero</p>
+    <div class="mt-3 h-1.5 w-16 rounded-full" style="background:#e31b23"></div>
+  </div>
+</a>
+<div class="rounded-2xl border overflow-hidden">
+  <div class="aspect-[4/3] bg-neutral-100 overflow-hidden cursor-pointer toggle-description">
+    <img src="../img/tipografia bauhaus.png" alt="Tipografía Bauhaus" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4 cursor-pointer toggle-description">
+    <h3 class="font-bold text-lg">Tipografía</h3>
+    <p class="text-sm text-neutral-700">Sans serif geométricas, grillas y legibilidad</p>
+    <div class="mt-3 h-1.5 w-16 rounded-full" style="background:#f2c100"></div>
+  </div>
+  <div class="hidden description p-4 pt-0">
+    <p class="text-sm text-neutral-700">La tipografía Bauhaus, liderada por figuras como Herbert Bayer, buscaba la universalidad y la claridad. Se caracteriza por el uso de formas geométricas simples, la eliminación de mayúsculas (como en la fuente 'Universal') y un enfoque en la función por encima del adorno, sentando las bases del diseño gráfico moderno.</p>
+  </div>
+</div>
+<a href="multimedia.html#objetos" class="block rounded-2xl border overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg">
+  <div class="aspect-[4/3] bg-neutral-100">
+    <img src="../img/objetos/Ajedrez Bauhaus.jpg" alt="Ajedrez Bauhaus" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4">
+    <h3 class="font-bold text-lg">Objetos de diseño</h3>
+    <p class="text-sm text-neutral-700">Ajedrez Bauhaus, diseño funcional y geométrico</p>
+    <div class="mt-3 h-1.5 w-16 rounded-full" style="background:#111111"></div>
+  </div>
+</a>
+</div>
+</main>
+
+<div id="footer"></div>
+<script src="../js/app.js" defer></script>
+</body>
+</html>
